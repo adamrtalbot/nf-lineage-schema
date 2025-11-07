@@ -1,7 +1,7 @@
 # FileOutput Schema
 
 ```txt
-https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput
+https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/spec/oneOf/5
 ```
 
 Model a base class for workflow and task outputs representing real files with metadata
@@ -10,11 +10,11 @@ Model a base class for workflow and task outputs representing real files with me
 | :------------------ | :--------- | :------------- | :----------- | :---------------- | :-------------------- | :------------------ | :----------------------------------------------------------------------------------------------------------- |
 | Can be instantiated | No         | Unknown status | No           | Forbidden         | Forbidden             | none                | [nextflow-lineage-v1beta1-schema.json\*](../out/nextflow-lineage-v1beta1-schema.json "open original schema") |
 
-## FileOutput Type
+## 5 Type
 
 `object` ([FileOutput](nextflow-lineage-v1beta1-schema-definitions-fileoutput.md))
 
-# FileOutput Properties
+# 5 Properties
 
 | Property                    | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                               |
 | :-------------------------- | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

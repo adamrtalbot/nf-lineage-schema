@@ -1,7 +1,7 @@
 # TaskOutput Schema
 
 ```txt
-https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput
+https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/spec/oneOf/4
 ```
 
 Models task results
@@ -10,11 +10,11 @@ Models task results
 | :------------------ | :--------- | :------------- | :----------- | :---------------- | :-------------------- | :------------------ | :----------------------------------------------------------------------------------------------------------- |
 | Can be instantiated | No         | Unknown status | No           | Forbidden         | Forbidden             | none                | [nextflow-lineage-v1beta1-schema.json\*](../out/nextflow-lineage-v1beta1-schema.json "open original schema") |
 
-## TaskOutput Type
+## 4 Type
 
 `object` ([TaskOutput](nextflow-lineage-v1beta1-schema-definitions-taskoutput.md))
 
-# TaskOutput Properties
+# 4 Properties
 
 | Property                    | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                     |
 | :-------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

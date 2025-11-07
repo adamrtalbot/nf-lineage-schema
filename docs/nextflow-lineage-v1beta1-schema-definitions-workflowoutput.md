@@ -1,7 +1,7 @@
 # WorkflowOutput Schema
 
 ```txt
-https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowOutput
+https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/spec/oneOf/1
 ```
 
 Models the results of a workflow execution
@@ -10,11 +10,11 @@ Models the results of a workflow execution
 | :------------------ | :--------- | :------------- | :----------- | :---------------- | :-------------------- | :------------------ | :----------------------------------------------------------------------------------------------------------- |
 | Can be instantiated | No         | Unknown status | No           | Forbidden         | Forbidden             | none                | [nextflow-lineage-v1beta1-schema.json\*](../out/nextflow-lineage-v1beta1-schema.json "open original schema") |
 
-## WorkflowOutput Type
+## 1 Type
 
 `object` ([WorkflowOutput](nextflow-lineage-v1beta1-schema-definitions-workflowoutput.md))
 
-# WorkflowOutput Properties
+# 1 Properties
 
 | Property                    | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                 |
 | :-------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

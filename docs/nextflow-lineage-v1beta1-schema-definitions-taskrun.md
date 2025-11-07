@@ -1,7 +1,7 @@
 # TaskRun Schema
 
 ```txt
-https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun
+https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/spec/oneOf/3
 ```
 
 Models a task execution including code, environment, and execution context
@@ -10,11 +10,11 @@ Models a task execution including code, environment, and execution context
 | :------------------ | :--------- | :------------- | :----------- | :---------------- | :-------------------- | :------------------ | :----------------------------------------------------------------------------------------------------------- |
 | Can be instantiated | No         | Unknown status | No           | Forbidden         | Forbidden             | none                | [nextflow-lineage-v1beta1-schema.json\*](../out/nextflow-lineage-v1beta1-schema.json "open original schema") |
 
-## TaskRun Type
+## 3 Type
 
 `object` ([TaskRun](nextflow-lineage-v1beta1-schema-definitions-taskrun.md))
 
-# TaskRun Properties
+# 3 Properties
 
 | Property                      | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                             |
 | :---------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

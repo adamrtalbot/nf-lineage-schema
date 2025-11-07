@@ -8,6 +8,11 @@ This is an **unofficial schema** for the Nextflow lineage feature.
 - It is **not supported** in any way, shape, or form
 - Use at your own risk
 
+## Compatibility
+
+- **Updated for Nextflow 25.10+**: The schema now supports the new version/kind/spec wrapper format introduced in Nextflow 25.10 (PR #6075)
+- Serialized lineage objects are now wrapped with `version`, `kind`, and `spec` fields for better type discrimination and forward compatibility
+
 ## Documentation
 
 See the [`docs`](./docs/README.md) directory for the documentation on the nf-lineage models.

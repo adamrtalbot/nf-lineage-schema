@@ -1,7 +1,7 @@
 # Workflow Schema
 
 ```txt
-https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/workflow
+https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/spec/oneOf/2
 ```
 
 Models a workflow definition including source code and version control information
@@ -10,11 +10,11 @@ Models a workflow definition including source code and version control informati
 | :------------------ | :--------- | :------------- | :----------- | :---------------- | :-------------------- | :------------------ | :----------------------------------------------------------------------------------------------------------- |
 | Can be instantiated | No         | Unknown status | No           | Forbidden         | Forbidden             | none                | [nextflow-lineage-v1beta1-schema.json\*](../out/nextflow-lineage-v1beta1-schema.json "open original schema") |
 
-## workflow Type
+## 2 Type
 
 `object` ([Workflow](nextflow-lineage-v1beta1-schema-definitions-workflow.md))
 
-# workflow Properties
+# 2 Properties
 
 | Property                    | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                            |
 | :-------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |

@@ -500,31 +500,60 @@
     },
     "oneOf": [
         {
-            "title": "Single Workflow Run",
-            "description": "Single workflow run lineage data",
-            "allOf": [
-                {
-                    "$ref": "#/definitions/WorkflowRun"
+            "title": "Single Serialized Object",
+            "description": "Single lineage object (WorkflowRun, TaskRun, FileOutput, etc.) serialized with version/kind/spec wrapper",
+            "type": "object",
+            "properties": {
+                "version": {
+                    "type": "string",
+                    "const": "lineage/v1beta1",
+                    "description": "Lineage model version identifier - must be 'lineage/v1beta1'",
+                    "examples": [
+                        "lineage/v1beta1"
+                    ]
                 },
-                {
-                    "title": "Lineage Version Constraint",
-                    "description": "Version constraint for single workflow run lineage data - ensures the version field is present and set to 'lineage/v1beta1'",
-                    "type": "object",
-                    "properties": {
-                        "version": {
-                            "type": "string",
-                            "const": "lineage/v1beta1",
-                            "description": "Lineage model version identifier - must be 'lineage/v1beta1'",
-                            "examples": [
-                                "lineage/v1beta1"
-                            ]
+                "kind": {
+                    "type": "string",
+                    "enum": [
+                        "WorkflowRun",
+                        "WorkflowOutput",
+                        "Workflow",
+                        "TaskRun",
+                        "TaskOutput",
+                        "FileOutput"
+                    ],
+                    "description": "Type discriminator for polymorphic lineage objects"
+                },
+                "spec": {
+                    "description": "The actual lineage object data wrapped in the spec field",
+                    "oneOf": [
+                        {
+                            "$ref": "#/definitions/WorkflowRun"
+                        },
+                        {
+                            "$ref": "#/definitions/WorkflowOutput"
+                        },
+                        {
+                            "$ref": "#/definitions/Workflow"
+                        },
+                        {
+                            "$ref": "#/definitions/TaskRun"
+                        },
+                        {
+                            "$ref": "#/definitions/TaskOutput"
+                        },
+                        {
+                            "$ref": "#/definitions/FileOutput"
                         }
-                    },
-                    "required": [
-                        "version"
                     ]
                 }
-            ]
+            },
+            "required": [
+                "version",
+                "kind",
+                "spec"
+            ],
+            "additionalProperties": false
         },
         {
             "title": "Multiple Workflow Runs",
