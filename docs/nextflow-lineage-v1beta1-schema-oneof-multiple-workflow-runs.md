@@ -18,7 +18,7 @@ Multiple workflow runs lineage data
 
 | Property                      | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                    |
 | :---------------------------- | :------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [version](#version)           | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-oneof-multiple-workflow-runs-properties-version.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/1/properties/version")                       |
+| [version](#version)           | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-oneof-multiple-workflow-runs-properties-lineage-version.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/1/properties/version")               |
 | [workflowRuns](#workflowruns) | `array`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-oneof-multiple-workflow-runs-properties-workflow-runs-collection.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/1/properties/workflowRuns") |
 
 ## version
@@ -29,15 +29,15 @@ Lineage model version identifier - must be 'lineage/v1beta1'
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Lineage Version](nextflow-lineage-v1beta1-schema-oneof-multiple-workflow-runs-properties-lineage-version.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-oneof-multiple-workflow-runs-properties-version.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/1/properties/version")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-oneof-multiple-workflow-runs-properties-lineage-version.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/1/properties/version")
 
 ### version Type
 
-`string`
+`string` ([Lineage Version](nextflow-lineage-v1beta1-schema-oneof-multiple-workflow-runs-properties-lineage-version.md))
 
 ### version Constraints
 

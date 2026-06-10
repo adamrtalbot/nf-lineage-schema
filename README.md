@@ -8,6 +8,12 @@ This is an **unofficial schema** for the Nextflow lineage feature.
 - It is **not supported** in any way, shape, or form
 - Use at your own risk
 
+## Compatibility
+
+- **Updated for Nextflow 26.04**: `WorkflowRun` now includes an optional `metadata` field capturing the raw workflow execution metadata, including Seqera Platform context (`platform`), introduced in Nextflow 26.04 (PR #6545). The field is absent for runs recorded by older Nextflow versions.
+- **Nextflow 25.10+**: The schema supports the version/kind/spec wrapper format introduced in Nextflow 25.10 (PR #6075). Serialized lineage objects are wrapped with `version`, `kind`, and `spec` fields for better type discrimination and forward compatibility.
+- The lineage data model version remains `lineage/v1beta1`.
+
 ## Documentation
 
 See the [`docs`](./docs/README.md) directory for the documentation on the nf-lineage models.

@@ -1,7 +1,7 @@
 # TaskOutput Schema
 
 ```txt
-https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput
+https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/spec/oneOf/4
 ```
 
 Models task results
@@ -10,19 +10,19 @@ Models task results
 | :------------------ | :--------- | :------------- | :----------- | :---------------- | :-------------------- | :------------------ | :----------------------------------------------------------------------------------------------------------- |
 | Can be instantiated | No         | Unknown status | No           | Forbidden         | Forbidden             | none                | [nextflow-lineage-v1beta1-schema.json\*](../out/nextflow-lineage-v1beta1-schema.json "open original schema") |
 
-## TaskOutput Type
+## 4 Type
 
 `object` ([TaskOutput](nextflow-lineage-v1beta1-schema-definitions-taskoutput.md))
 
-# TaskOutput Properties
+# 4 Properties
 
-| Property                    | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                     |
-| :-------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [taskRun](#taskrun)         | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-taskrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/taskRun")               |
-| [workflowRun](#workflowrun) | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-workflowrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/workflowRun")       |
-| [createdAt](#createdat)     | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-createdat.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/createdAt")           |
-| [output](#output)           | `array`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-task-output-parameters.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/output") |
-| [labels](#labels)           | `array`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-task-output-labels.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/labels")     |
+| Property                    | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                          |
+| :-------------------------- | :------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [taskRun](#taskrun)         | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-task-run-reference.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/taskRun")         |
+| [workflowRun](#workflowrun) | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-workflow-run-reference.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/workflowRun") |
+| [createdAt](#createdat)     | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-created-at.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/createdAt")               |
+| [output](#output)           | `array`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-task-output-parameters.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/output")      |
+| [labels](#labels)           | `array`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-task-output-labels.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/labels")          |
 
 ## taskRun
 
@@ -32,15 +32,15 @@ Reference to the task that generated the output
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Task Run Reference](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-task-run-reference.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-taskrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/taskRun")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-task-run-reference.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/taskRun")
 
 ### taskRun Type
 
-`string`
+`string` ([Task Run Reference](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-task-run-reference.md))
 
 ## workflowRun
 
@@ -50,15 +50,15 @@ Reference to the WorkflowRun that generated the output
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Workflow Run Reference](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-workflow-run-reference.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-workflowrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/workflowRun")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-workflow-run-reference.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/workflowRun")
 
 ### workflowRun Type
 
-`string`
+`string` ([Workflow Run Reference](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-workflow-run-reference.md))
 
 ## createdAt
 
@@ -68,15 +68,15 @@ Creation date of this task output description (ISO 8601 format)
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Created At](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-created-at.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-createdat.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/createdAt")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-created-at.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/createdAt")
 
 ### createdAt Type
 
-`string`
+`string` ([Created At](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-created-at.md))
 
 ### createdAt Constraints
 

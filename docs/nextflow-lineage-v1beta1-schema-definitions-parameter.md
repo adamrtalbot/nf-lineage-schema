@@ -18,8 +18,8 @@ Model Workflow and Task Parameters including input/output channels and environme
 
 | Property        | Type          | Required | Nullable       | Defined by                                                                                                                                                                                                                           |
 | :-------------- | :------------ | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [type](#type)   | `string`      | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-type.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/type")             |
-| [name](#name)   | `string`      | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/name")             |
+| [type](#type)   | `string`      | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-type.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/type")   |
+| [name](#name)   | `string`      | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/name")   |
 | [value](#value) | Not specified | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-value.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/value") |
 
 ## type
@@ -30,15 +30,15 @@ The parameter type - one of the supported Nextflow parameter types
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Parameter Type](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-type.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-type.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/type")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-type.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/type")
 
 ### type Type
 
-`string`
+`string` ([Parameter Type](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-type.md))
 
 ### type Constraints
 
@@ -88,15 +88,15 @@ The parameter name - must be a valid identifier
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Parameter Name](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-name.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/name")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/name")
 
 ### name Type
 
-`string`
+`string` ([Parameter Name](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-name.md))
 
 ### name Constraints
 

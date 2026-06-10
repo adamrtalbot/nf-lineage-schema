@@ -1,4 +1,4 @@
-# Untitled undefined type in Nextflow Lineage Data Model v1beta1 Schema
+# Architecture Schema
 
 ```txt
 https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/architecture
@@ -12,4 +12,4 @@ Architecture defined in the Spack environment used for the task run
 
 ## architecture Type
 
-`string`
+`string` ([Architecture](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-architecture.md))
