@@ -18,9 +18,23 @@
 
 * [Global Variables](./nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-global-variables.md "Global variables defined in the task run") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/globalVars`
 
+* [Manifest](./nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-manifest.md "Workflow manifest as defined in the configuration") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/manifest`
+
 * [Multiple Workflow Runs](./nextflow-lineage-v1beta1-schema-oneof-multiple-workflow-runs.md "Multiple workflow runs lineage data") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/1`
 
+* [Nextflow Runtime Metadata](./nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-nextflow-runtime-metadata.md "Nextflow runtime information (version, build, language settings)") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/nextflow`
+
 * [Parameter](./nextflow-lineage-v1beta1-schema-definitions-parameter.md "Model Workflow and Task Parameters including input/output channels and environment variables") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter`
+
+* [Platform Compute Environment](./nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment.md "Platform compute environment for the workflow execution") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/computeEnv`
+
+* [Platform Pipeline](./nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline.md "Platform pipeline for the workflow execution") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/pipeline`
+
+* [Platform User](./nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user.md "Platform user executing the workflow") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/user`
+
+* [Platform Workspace](./nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-workspace.md "Platform workspace for the workflow execution") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workspace`
+
+* [PlatformMetadata](./nextflow-lineage-v1beta1-schema-definitions-platformmetadata.md "Seqera Platform metadata associated with a workflow execution (introduced in Nextflow 26") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata`
 
 * [Single Serialized Object](./nextflow-lineage-v1beta1-schema-oneof-single-serialized-object.md "Single lineage object (WorkflowRun, TaskRun, FileOutput, etc") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0`
 
@@ -34,11 +48,17 @@
 
 * [WorkflowRun](./nextflow-lineage-v1beta1-schema-definitions-workflowrun.md "Models a Workflow Execution including the workflow definition, runtime parameters, and configuration") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun`
 
+* [WorkflowRunMetadata](./nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata.md "Raw metadata describing the workflow execution context, derived from Nextflow's workflow metadata") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata`
+
 ### Arrays
 
 * [Binary Entries](./nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-binary-entries.md "Binaries used in the task run") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/binEntries`
 
+* [Configuration Files](./nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-configuration-files.md "Configuration files used for the run") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/configFiles`
+
 * [Labels](./nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-labels.md "Labels attached to the data") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/labels`
+
+* [Platform Labels](./nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-labels.md "Platform labels attached to the workflow execution") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/labels`
 
 * [Script Files](./nextflow-lineage-v1beta1-schema-definitions-workflow-properties-script-files.md "List of script files defining a workflow (main script and modules)") – `https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Workflow/properties/scriptFiles`
 

@@ -1,4 +1,4 @@
-# Untitled undefined type in Nextflow Lineage Data Model v1beta1 Schema
+# Repository Schema
 
 ```txt
 https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Workflow/properties/repository
@@ -12,7 +12,7 @@ Workflow repository URL (git, github, etc.) or null if local
 
 ## repository Type
 
-`string`
+`string` ([Repository](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-repository.md))
 
 ## repository Constraints
 

@@ -16,11 +16,11 @@ Single lineage object (WorkflowRun, TaskRun, FileOutput, etc.) serialized with v
 
 # 0 Properties
 
-| Property            | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                |
-| :------------------ | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [version](#version) | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-version.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/version") |
-| [kind](#kind)       | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-kind.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/kind")       |
-| [spec](#spec)       | Merged   | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-spec.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/spec")       |
+| Property            | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                         |
+| :------------------ | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [version](#version) | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-lineage-version.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/version")  |
+| [kind](#kind)       | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-object-kind.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/kind")         |
+| [spec](#spec)       | Merged   | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-lineage-object-spec.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/spec") |
 
 ## version
 
@@ -30,15 +30,15 @@ Lineage model version identifier - must be 'lineage/v1beta1'
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Lineage Version](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-lineage-version.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-version.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/version")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-lineage-version.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/version")
 
 ### version Type
 
-`string`
+`string` ([Lineage Version](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-lineage-version.md))
 
 ### version Constraints
 
@@ -62,15 +62,15 @@ Type discriminator for polymorphic lineage objects
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Object Kind](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-object-kind.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-kind.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/kind")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-object-kind.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/kind")
 
 ### kind Type
 
-`string`
+`string` ([Object Kind](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-object-kind.md))
 
 ### kind Constraints
 
@@ -93,15 +93,15 @@ The actual lineage object data wrapped in the spec field
 
 * is required
 
-* Type: merged type ([Details](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-spec.md))
+* Type: merged type ([Lineage Object Spec](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-lineage-object-spec.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-spec.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/spec")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-lineage-object-spec.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/oneOf/0/properties/spec")
 
 ### spec Type
 
-merged type ([Details](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-spec.md))
+merged type ([Lineage Object Spec](nextflow-lineage-v1beta1-schema-oneof-single-serialized-object-properties-lineage-object-spec.md))
 
 one (and only one) of
 

@@ -20,7 +20,7 @@ Models a workflow definition including source code and version control informati
 | :-------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | [scriptFiles](#scriptfiles) | `array`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-script-files.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Workflow/properties/scriptFiles") |
 | [repository](#repository)   | `string` | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-repository.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Workflow/properties/repository")    |
-| [commitId](#commitid)       | `string` | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-commitid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Workflow/properties/commitId")        |
+| [commitId](#commitid)       | `string` | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-commit-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Workflow/properties/commitId")       |
 
 ## scriptFiles
 
@@ -67,7 +67,7 @@ Workflow repository URL (git, github, etc.) or null if local
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Repository](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-repository.md))
 
 * can be null
 
@@ -75,7 +75,7 @@ Workflow repository URL (git, github, etc.) or null if local
 
 ### repository Type
 
-`string`
+`string` ([Repository](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-repository.md))
 
 ### repository Constraints
 
@@ -99,15 +99,15 @@ Git commit identifier (SHA) or null if not from a repository
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Commit ID](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-commit-id.md))
 
 * can be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-commitid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Workflow/properties/commitId")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-commit-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Workflow/properties/commitId")
 
 ### commitId Type
 
-`string`
+`string` ([Commit ID](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-commit-id.md))
 
 ### commitId Constraints
 
