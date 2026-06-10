@@ -23,6 +23,7 @@ Models a Workflow Execution including the workflow definition, runtime parameter
 | [name](#name)           | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/name")                  |
 | [params](#params)       | `array`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-workflow-parameters.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/params") |
 | [config](#config)       | `object` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-configuration.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/config")       |
+| [metadata](#metadata)   | `object` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/metadata")                      |
 
 ## workflow
 
@@ -147,3 +148,21 @@ Resolved Configuration
 ### config Type
 
 `object` ([Configuration](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-configuration.md))
+
+## metadata
+
+Raw metadata describing the workflow execution context, derived from Nextflow's workflow metadata. End-of-run properties (completed, duration, exitStatus, errorMessage, errorReport, stats, success) are excluded because the record is written at the start of the run. Additional properties are permitted to accommodate future metadata fields.
+
+`metadata`
+
+* is optional
+
+* Type: `object` ([WorkflowRunMetadata](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata.md))
+
+* cannot be null
+
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/metadata")
+
+### metadata Type
+
+`object` ([WorkflowRunMetadata](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata.md))

@@ -486,6 +486,10 @@
                     "type": "object",
                     "title": "Configuration",
                     "description": "Resolved Configuration"
+                },
+                "metadata": {
+                    "$ref": "#/definitions/WorkflowRunMetadata",
+                    "description": "Raw workflow execution metadata (introduced in Nextflow 26.04). Captures the resolved workflow metadata available at the start of the run, including Seqera Platform context when applicable. May be null/absent for runs recorded by older Nextflow versions or when metadata collection fails."
                 }
             },
             "required": [
@@ -496,6 +500,271 @@
                 "config"
             ],
             "additionalProperties": false
+        },
+        "WorkflowRunMetadata": {
+            "type": "object",
+            "title": "WorkflowRunMetadata",
+            "description": "Raw metadata describing the workflow execution context, derived from Nextflow's workflow metadata. End-of-run properties (completed, duration, exitStatus, errorMessage, errorReport, stats, success) are excluded because the record is written at the start of the run. Additional properties are permitted to accommodate future metadata fields.",
+            "properties": {
+                "runName": {
+                    "type": "string",
+                    "description": "Mnemonic name of the workflow run",
+                    "examples": [
+                        "big_kare",
+                        "silly_darwin"
+                    ]
+                },
+                "scriptId": {
+                    "type": "string",
+                    "description": "Checksum of the main workflow script"
+                },
+                "scriptFile": {
+                    "type": "string",
+                    "description": "Path/URI of the main workflow script"
+                },
+                "scriptName": {
+                    "type": "string",
+                    "description": "File name of the main workflow script"
+                },
+                "repository": {
+                    "type": ["string", "null"],
+                    "description": "Workflow project repository URL, or null if run locally"
+                },
+                "commitId": {
+                    "type": ["string", "null"],
+                    "description": "Git commit identifier of the workflow project, or null"
+                },
+                "revision": {
+                    "type": ["string", "null"],
+                    "description": "Git branch or tag of the workflow project, or null"
+                },
+                "start": {
+                    "type": "string",
+                    "format": "date-time",
+                    "description": "Timestamp when the workflow run started (ISO 8601 format)"
+                },
+                "commandLine": {
+                    "type": "string",
+                    "description": "Command line used to launch the workflow run",
+                    "examples": [
+                        "nextflow run 'https://github.com/nextflow-io/hello' -name big_kare -with-tower -r master"
+                    ]
+                },
+                "nextflow": {
+                    "type": "object",
+                    "title": "Nextflow Runtime Metadata",
+                    "description": "Nextflow runtime information (version, build, language settings)",
+                    "examples": [
+                        {
+                            "version": "26.04.0",
+                            "build": "5950",
+                            "timestamp": "2026-04-01T00:00:00Z",
+                            "enable": {
+                                "dsl": 2.0
+                            }
+                        }
+                    ]
+                },
+                "projectDir": {
+                    "type": "string",
+                    "description": "Directory where the workflow project is stored"
+                },
+                "projectName": {
+                    "type": "string",
+                    "description": "Name of the workflow project"
+                },
+                "launchDir": {
+                    "type": "string",
+                    "description": "Directory where the workflow run was launched"
+                },
+                "outputDir": {
+                    "type": "string",
+                    "description": "Workflow output directory"
+                },
+                "workDir": {
+                    "type": "string",
+                    "description": "Directory where tasks temporary files are stored"
+                },
+                "homeDir": {
+                    "type": "string",
+                    "description": "User home directory"
+                },
+                "userName": {
+                    "type": "string",
+                    "description": "Name of the user that launched the workflow run"
+                },
+                "profile": {
+                    "type": "string",
+                    "description": "Used configuration profile(s)"
+                },
+                "sessionId": {
+                    "type": "string",
+                    "description": "Unique identifier (UUID) associated with the execution session"
+                },
+                "resume": {
+                    "type": "boolean",
+                    "description": "Whether the run was launched with the resume option"
+                },
+                "stubRun": {
+                    "type": "boolean",
+                    "description": "Whether the run was launched in stub-run mode"
+                },
+                "preview": {
+                    "type": "boolean",
+                    "description": "Whether the run was launched in preview mode"
+                },
+                "containerEngine": {
+                    "type": ["string", "null"],
+                    "description": "Container engine used to execute tasks, or null"
+                },
+                "container": {
+                    "description": "Default container image, or a map of process name to container image",
+                    "type": ["string", "object", "null"]
+                },
+                "configFiles": {
+                    "type": "array",
+                    "title": "Configuration Files",
+                    "items": {
+                        "type": "string"
+                    },
+                    "description": "Configuration files used for the run"
+                },
+                "manifest": {
+                    "type": "object",
+                    "title": "Manifest",
+                    "description": "Workflow manifest as defined in the configuration"
+                },
+                "wave": {
+                    "type": ["object", "null"],
+                    "title": "Wave Metadata",
+                    "description": "Wave container service metadata, when enabled"
+                },
+                "fusion": {
+                    "type": ["object", "null"],
+                    "title": "Fusion Metadata",
+                    "description": "Fusion file system metadata, when enabled"
+                },
+                "failOnIgnore": {
+                    "type": "boolean",
+                    "description": "Whether the run fails on ignored errors"
+                },
+                "platform": {
+                    "$ref": "#/definitions/PlatformMetadata",
+                    "description": "Seqera Platform metadata for the workflow execution, when run via the Platform"
+                }
+            },
+            "additionalProperties": true
+        },
+        "PlatformMetadata": {
+            "type": "object",
+            "title": "PlatformMetadata",
+            "description": "Seqera Platform metadata associated with a workflow execution (introduced in Nextflow 26.04).",
+            "properties": {
+                "workflowId": {
+                    "type": "string",
+                    "description": "Seqera Platform workflow identifier",
+                    "examples": [
+                        "wf1234"
+                    ]
+                },
+                "workflowUrl": {
+                    "type": "string",
+                    "description": "Seqera Platform watch URL for the workflow execution"
+                },
+                "user": {
+                    "type": "object",
+                    "title": "Platform User",
+                    "description": "Platform user executing the workflow",
+                    "properties": {
+                        "id": {
+                            "type": "string",
+                            "description": "User identifier"
+                        },
+                        "userName": {
+                            "type": "string",
+                            "description": "User name"
+                        },
+                        "organization": {
+                            "type": "string",
+                            "description": "User organization"
+                        }
+                    }
+                },
+                "workspace": {
+                    "type": "object",
+                    "title": "Platform Workspace",
+                    "description": "Platform workspace for the workflow execution",
+                    "properties": {
+                        "id": {
+                            "type": "string",
+                            "description": "Workspace identifier"
+                        },
+                        "name": {
+                            "type": "string",
+                            "description": "Workspace name"
+                        },
+                        "fullName": {
+                            "type": "string",
+                            "description": "Workspace full name"
+                        },
+                        "organization": {
+                            "type": "string",
+                            "description": "Organization name"
+                        }
+                    }
+                },
+                "computeEnv": {
+                    "type": "object",
+                    "title": "Platform Compute Environment",
+                    "description": "Platform compute environment for the workflow execution",
+                    "properties": {
+                        "id": {
+                            "type": "string",
+                            "description": "Compute environment identifier"
+                        },
+                        "name": {
+                            "type": "string",
+                            "description": "Compute environment name"
+                        },
+                        "platform": {
+                            "type": "string",
+                            "description": "Compute environment platform (e.g. aws-batch, azure-batch)"
+                        }
+                    }
+                },
+                "pipeline": {
+                    "type": "object",
+                    "title": "Platform Pipeline",
+                    "description": "Platform pipeline for the workflow execution",
+                    "properties": {
+                        "id": {
+                            "type": "string",
+                            "description": "Pipeline identifier"
+                        },
+                        "name": {
+                            "type": "string",
+                            "description": "Pipeline name"
+                        },
+                        "revision": {
+                            "type": "string",
+                            "description": "Pipeline revision"
+                        },
+                        "commitId": {
+                            "type": "string",
+                            "description": "Pipeline commit identifier"
+                        }
+                    }
+                },
+                "labels": {
+                    "type": "array",
+                    "title": "Platform Labels",
+                    "items": {
+                        "type": "string"
+                    },
+                    "description": "Platform labels attached to the workflow execution"
+                }
+            },
+            "additionalProperties": true
         }
     },
     "oneOf": [
