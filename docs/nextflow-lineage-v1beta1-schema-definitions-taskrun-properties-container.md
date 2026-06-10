@@ -1,4 +1,4 @@
-# Untitled undefined type in Nextflow Lineage Data Model v1beta1 Schema
+# Container Schema
 
 ```txt
 https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/container
@@ -12,4 +12,4 @@ Container used for the task run
 
 ## container Type
 
-`string`
+`string` ([Container](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-container.md))

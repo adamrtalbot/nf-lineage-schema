@@ -16,11 +16,11 @@ Models a checksum including the value as well as the algorithm and mode used to 
 
 # codeChecksum Properties
 
-| Property                | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                       |
-| :---------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [value](#value)         | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-value.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/value")         |
-| [algorithm](#algorithm) | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-algorithm.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/algorithm") |
-| [mode](#mode)           | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-mode.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/mode")           |
+| Property                | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                |
+| :---------------------- | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [value](#value)         | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-value.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/value")         |
+| [algorithm](#algorithm) | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-algorithm.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/algorithm") |
+| [mode](#mode)           | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-mode.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/mode")           |
 
 ## value
 
@@ -30,15 +30,15 @@ The checksum value as a hexadecimal string
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Checksum Value](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-value.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-value.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/value")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-value.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/value")
 
 ### value Type
 
-`string`
+`string` ([Checksum Value](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-value.md))
 
 ### value Constraints
 
@@ -70,15 +70,15 @@ The algorithm used to compute the checksum. Currently only 'nextflow' is support
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Checksum Algorithm](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-algorithm.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-algorithm.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/algorithm")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-algorithm.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/algorithm")
 
 ### algorithm Type
 
-`string`
+`string` ([Checksum Algorithm](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-algorithm.md))
 
 ### algorithm Constraints
 
@@ -96,15 +96,15 @@ The hashing mode used to compute the checksum
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Checksum Mode](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-mode.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-mode.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/mode")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-mode.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/mode")
 
 ### mode Type
 
-`string`
+`string` ([Checksum Mode](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-mode.md))
 
 ### mode Constraints
 

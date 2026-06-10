@@ -1,4 +1,4 @@
-# Untitled boolean in Nextflow Lineage Data Model v1beta1 Schema
+# Preview Schema
 
 ```txt
 https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/preview
@@ -12,4 +12,4 @@ Whether the run was launched in preview mode
 
 ## preview Type
 
-`boolean`
+`boolean` ([Preview](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-preview.md))

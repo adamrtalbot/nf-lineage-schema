@@ -12,4 +12,4 @@ Configuration files used for the run
 
 ## configFiles Type
 
-`string[]`
+`string[]` ([Configuration File](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-configuration-files-configuration-file.md))

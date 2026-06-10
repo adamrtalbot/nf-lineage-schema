@@ -30,11 +30,11 @@ Reference this group by using
 {"$ref":"https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum"}
 ```
 
-| Property                | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                       |
-| :---------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [value](#value)         | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-value.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/value")         |
-| [algorithm](#algorithm) | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-algorithm.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/algorithm") |
-| [mode](#mode)           | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-mode.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/mode")           |
+| Property                | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                |
+| :---------------------- | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [value](#value)         | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-value.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/value")         |
+| [algorithm](#algorithm) | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-algorithm.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/algorithm") |
+| [mode](#mode)           | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-mode.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/mode")           |
 
 ### value
 
@@ -44,15 +44,15 @@ The checksum value as a hexadecimal string
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Checksum Value](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-value.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-value.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/value")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-value.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/value")
 
 #### value Type
 
-`string`
+`string` ([Checksum Value](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-value.md))
 
 #### value Constraints
 
@@ -84,15 +84,15 @@ The algorithm used to compute the checksum. Currently only 'nextflow' is support
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Checksum Algorithm](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-algorithm.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-algorithm.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/algorithm")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-algorithm.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/algorithm")
 
 #### algorithm Type
 
-`string`
+`string` ([Checksum Algorithm](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-algorithm.md))
 
 #### algorithm Constraints
 
@@ -110,15 +110,15 @@ The hashing mode used to compute the checksum
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Checksum Mode](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-mode.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-mode.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/mode")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-mode.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Checksum/properties/mode")
 
 #### mode Type
 
-`string`
+`string` ([Checksum Mode](nextflow-lineage-v1beta1-schema-definitions-checksum-properties-checksum-mode.md))
 
 #### mode Constraints
 
@@ -157,10 +157,10 @@ Reference this group by using
 {"$ref":"https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/DataPath"}
 ```
 
-| Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                             |
-| :-------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [path](#path)         | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-datapath-properties-path.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/DataPath/properties/path") |
-| [checksum](#checksum) | `object` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/DataPath/properties/checksum")             |
+| Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                  |
+| :-------------------- | :------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [path](#path)         | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-datapath-properties-data-path.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/DataPath/properties/path") |
+| [checksum](#checksum) | `object` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/DataPath/properties/checksum")                  |
 
 ### path
 
@@ -170,15 +170,15 @@ Real path of the data as a URI (file://, s3://, etc.)
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Data Path](nextflow-lineage-v1beta1-schema-definitions-datapath-properties-data-path.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-datapath-properties-path.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/DataPath/properties/path")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-datapath-properties-data-path.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/DataPath/properties/path")
 
 #### path Type
 
-`string`
+`string` ([Data Path](nextflow-lineage-v1beta1-schema-definitions-datapath-properties-data-path.md))
 
 #### path Constraints
 
@@ -222,8 +222,8 @@ Reference this group by using
 
 | Property          | Type          | Required | Nullable       | Defined by                                                                                                                                                                                                                           |
 | :---------------- | :------------ | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [type](#type)     | `string`      | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-type.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/type")             |
-| [name](#name)     | `string`      | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/name")             |
+| [type](#type)     | `string`      | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-type.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/type")   |
+| [name](#name)     | `string`      | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/name")   |
 | [value](#value-1) | Not specified | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-value.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/value") |
 
 ### type
@@ -234,15 +234,15 @@ The parameter type - one of the supported Nextflow parameter types
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Parameter Type](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-type.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-type.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/type")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-type.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/type")
 
 #### type Type
 
-`string`
+`string` ([Parameter Type](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-type.md))
 
 #### type Constraints
 
@@ -292,15 +292,15 @@ The parameter name - must be a valid identifier
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Parameter Name](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-name.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/name")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Parameter/properties/name")
 
 #### name Type
 
-`string`
+`string` ([Parameter Name](nextflow-lineage-v1beta1-schema-definitions-parameter-properties-parameter-name.md))
 
 #### name Constraints
 
@@ -383,17 +383,17 @@ Reference this group by using
 {"$ref":"https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput"}
 ```
 
-| Property                    | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                               |
-| :-------------------------- | :-------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [path](#path-1)             | `string`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-path.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/path")               |
-| [checksum](#checksum-1)     | `object`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/checksum")                             |
-| [source](#source)           | `string`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-source.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/source")           |
-| [workflowRun](#workflowrun) | `string`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-workflowrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/workflowRun") |
-| [taskRun](#taskrun)         | `string`  | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-taskrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/taskRun")         |
-| [size](#size)               | `integer` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-size.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/size")               |
-| [createdAt](#createdat)     | `string`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-createdat.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/createdAt")     |
-| [modifiedAt](#modifiedat)   | `string`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-modifiedat.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/modifiedAt")   |
-| [labels](#labels)           | `array`   | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-labels.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/labels")           |
+| Property                    | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                          |
+| :-------------------------- | :-------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [path](#path-1)             | `string`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-output-path.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/path")                   |
+| [checksum](#checksum-1)     | `object`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/checksum")                                        |
+| [source](#source)           | `string`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-output-source.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/source")               |
+| [workflowRun](#workflowrun) | `string`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-workflow-run-reference.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/workflowRun") |
+| [taskRun](#taskrun)         | `string`  | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-task-run-reference.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/taskRun")         |
+| [size](#size)               | `integer` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-output-size.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/size")                   |
+| [createdAt](#createdat)     | `string`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-created-at.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/createdAt")               |
+| [modifiedAt](#modifiedat)   | `string`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-modified-at.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/modifiedAt")             |
+| [labels](#labels)           | `array`   | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-labels.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/labels")                      |
 
 ### path
 
@@ -403,15 +403,15 @@ Real path of the output data as a URI (file://, s3://, etc.)
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Output Path](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-output-path.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-path.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/path")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-output-path.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/path")
 
 #### path Type
 
-`string`
+`string` ([Output Path](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-output-path.md))
 
 #### path Constraints
 
@@ -453,15 +453,15 @@ Entity that generated the data - lid:// URI referencing FileOutput, TaskRun, or 
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Output Source](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-output-source.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-source.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/source")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-output-source.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/source")
 
 #### source Type
 
-`string`
+`string` ([Output Source](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-output-source.md))
 
 #### source Constraints
 
@@ -491,15 +491,15 @@ Reference to the WorkflowRun that generated the data - lid:// URI
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Workflow Run Reference](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-workflow-run-reference.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-workflowrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/workflowRun")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-workflow-run-reference.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/workflowRun")
 
 #### workflowRun Type
 
-`string`
+`string` ([Workflow Run Reference](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-workflow-run-reference.md))
 
 #### workflowRun Constraints
 
@@ -525,15 +525,15 @@ Reference to the task that generated the data - lid:// URI (null for workflow-le
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Task Run Reference](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-task-run-reference.md))
 
 * can be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-taskrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/taskRun")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-task-run-reference.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/taskRun")
 
 #### taskRun Type
 
-`string`
+`string` ([Task Run Reference](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-task-run-reference.md))
 
 #### taskRun Constraints
 
@@ -563,15 +563,15 @@ Size of the data
 
 * is required
 
-* Type: `integer`
+* Type: `integer` ([Output Size](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-output-size.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-size.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/size")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-output-size.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/size")
 
 #### size Type
 
-`integer`
+`integer` ([Output Size](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-output-size.md))
 
 #### size Constraints
 
@@ -585,15 +585,15 @@ Data creation date (ISO 8601 format)
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Created At](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-created-at.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-createdat.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/createdAt")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-created-at.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/createdAt")
 
 #### createdAt Type
 
-`string`
+`string` ([Created At](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-created-at.md))
 
 #### createdAt Constraints
 
@@ -607,15 +607,15 @@ Data last modified date (ISO 8601 format)
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Modified At](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-modified-at.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-modifiedat.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/modifiedAt")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-modified-at.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/FileOutput/properties/modifiedAt")
 
 #### modifiedAt Type
 
-`string`
+`string` ([Modified At](nextflow-lineage-v1beta1-schema-definitions-fileoutput-properties-modified-at.md))
 
 #### modifiedAt Constraints
 
@@ -647,13 +647,13 @@ Reference this group by using
 {"$ref":"https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput"}
 ```
 
-| Property                      | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                     |
-| :---------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [taskRun](#taskrun-1)         | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-taskrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/taskRun")               |
-| [workflowRun](#workflowrun-1) | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-workflowrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/workflowRun")       |
-| [createdAt](#createdat-1)     | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-createdat.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/createdAt")           |
-| [output](#output)             | `array`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-task-output-parameters.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/output") |
-| [labels](#labels-1)           | `array`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-task-output-labels.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/labels")     |
+| Property                      | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                          |
+| :---------------------------- | :------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [taskRun](#taskrun-1)         | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-task-run-reference.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/taskRun")         |
+| [workflowRun](#workflowrun-1) | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-workflow-run-reference.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/workflowRun") |
+| [createdAt](#createdat-1)     | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-created-at.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/createdAt")               |
+| [output](#output)             | `array`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-task-output-parameters.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/output")      |
+| [labels](#labels-1)           | `array`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-task-output-labels.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/labels")          |
 
 ### taskRun
 
@@ -663,15 +663,15 @@ Reference to the task that generated the output
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Task Run Reference](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-task-run-reference.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-taskrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/taskRun")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-task-run-reference.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/taskRun")
 
 #### taskRun Type
 
-`string`
+`string` ([Task Run Reference](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-task-run-reference.md))
 
 ### workflowRun
 
@@ -681,15 +681,15 @@ Reference to the WorkflowRun that generated the output
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Workflow Run Reference](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-workflow-run-reference.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-workflowrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/workflowRun")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-workflow-run-reference.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/workflowRun")
 
 #### workflowRun Type
 
-`string`
+`string` ([Workflow Run Reference](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-workflow-run-reference.md))
 
 ### createdAt
 
@@ -699,15 +699,15 @@ Creation date of this task output description (ISO 8601 format)
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Created At](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-created-at.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-createdat.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/createdAt")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-created-at.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskOutput/properties/createdAt")
 
 #### createdAt Type
 
-`string`
+`string` ([Created At](nextflow-lineage-v1beta1-schema-definitions-taskoutput-properties-created-at.md))
 
 #### createdAt Constraints
 
@@ -757,20 +757,20 @@ Reference this group by using
 {"$ref":"https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun"}
 ```
 
-| Property                      | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                             |
-| :---------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [sessionId](#sessionid)       | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-sessionid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/sessionId")         |
-| [name](#name-1)               | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/name")                   |
-| [codeChecksum](#codechecksum) | `object` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/codeChecksum")                          |
-| [script](#script)             | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-script.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/script")               |
-| [input](#input)               | `array`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-task-input-parameters.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/input") |
-| [container](#container)       | `string` | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-container.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/container")         |
-| [conda](#conda)               | `string` | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-conda.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/conda")                 |
-| [spack](#spack)               | `string` | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-spack.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/spack")                 |
-| [architecture](#architecture) | `string` | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-architecture.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/architecture")   |
-| [globalVars](#globalvars)     | `object` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-global-variables.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/globalVars") |
-| [binEntries](#binentries)     | `array`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-binary-entries.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/binEntries")   |
-| [workflowRun](#workflowrun-2) | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-workflowrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/workflowRun")     |
+| Property                      | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                    |
+| :---------------------------- | :------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [sessionId](#sessionid)       | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-session-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/sessionId")               |
+| [name](#name-1)               | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-task-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/name")                     |
+| [codeChecksum](#codechecksum) | `object` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-checksum.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/codeChecksum")                                 |
+| [script](#script)             | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-task-script.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/script")                 |
+| [input](#input)               | `array`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-task-input-parameters.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/input")        |
+| [container](#container)       | `string` | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-container.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/container")                |
+| [conda](#conda)               | `string` | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-conda-environment.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/conda")            |
+| [spack](#spack)               | `string` | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-spack-environment.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/spack")            |
+| [architecture](#architecture) | `string` | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-architecture.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/architecture")          |
+| [globalVars](#globalvars)     | `object` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-global-variables.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/globalVars")        |
+| [binEntries](#binentries)     | `array`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-binary-entries.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/binEntries")          |
+| [workflowRun](#workflowrun-2) | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-workflow-run-reference.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/workflowRun") |
 
 ### sessionId
 
@@ -780,15 +780,15 @@ Execution session identifier - UUID format
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Session ID](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-session-id.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-sessionid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/sessionId")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-session-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/sessionId")
 
 #### sessionId Type
 
-`string`
+`string` ([Session ID](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-session-id.md))
 
 #### sessionId Constraints
 
@@ -814,15 +814,15 @@ Task name as defined in the workflow
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Task Name](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-task-name.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/name")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-task-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/name")
 
 #### name Type
 
-`string`
+`string` ([Task Name](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-task-name.md))
 
 #### name Constraints
 
@@ -868,15 +868,15 @@ Resolved task script
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Task Script](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-task-script.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-script.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/script")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-task-script.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/script")
 
 #### script Type
 
-`string`
+`string` ([Task Script](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-task-script.md))
 
 ### input
 
@@ -904,7 +904,7 @@ Container used for the task run
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Container](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-container.md))
 
 * can be null
 
@@ -912,7 +912,7 @@ Container used for the task run
 
 #### container Type
 
-`string`
+`string` ([Container](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-container.md))
 
 ### conda
 
@@ -922,15 +922,15 @@ Conda environment used for the task run
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Conda Environment](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-conda-environment.md))
 
 * can be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-conda.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/conda")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-conda-environment.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/conda")
 
 #### conda Type
 
-`string`
+`string` ([Conda Environment](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-conda-environment.md))
 
 ### spack
 
@@ -940,15 +940,15 @@ Spack environment used for the task run
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Spack Environment](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-spack-environment.md))
 
 * can be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-spack.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/spack")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-spack-environment.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/spack")
 
 #### spack Type
 
-`string`
+`string` ([Spack Environment](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-spack-environment.md))
 
 ### architecture
 
@@ -958,7 +958,7 @@ Architecture defined in the Spack environment used for the task run
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Architecture](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-architecture.md))
 
 * can be null
 
@@ -966,7 +966,7 @@ Architecture defined in the Spack environment used for the task run
 
 #### architecture Type
 
-`string`
+`string` ([Architecture](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-architecture.md))
 
 ### globalVars
 
@@ -1012,15 +1012,15 @@ Workflow run associated to the task run
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Workflow Run Reference](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-workflow-run-reference.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-workflowrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/workflowRun")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-workflow-run-reference.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/TaskRun/properties/workflowRun")
 
 #### workflowRun Type
 
-`string`
+`string` ([Workflow Run Reference](nextflow-lineage-v1beta1-schema-definitions-taskrun-properties-workflow-run-reference.md))
 
 ## Definitions group Workflow
 
@@ -1034,7 +1034,7 @@ Reference this group by using
 | :-------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | [scriptFiles](#scriptfiles) | `array`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-script-files.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Workflow/properties/scriptFiles") |
 | [repository](#repository)   | `string` | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-repository.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Workflow/properties/repository")    |
-| [commitId](#commitid)       | `string` | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-commitid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Workflow/properties/commitId")        |
+| [commitId](#commitid)       | `string` | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-commit-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Workflow/properties/commitId")       |
 
 ### scriptFiles
 
@@ -1081,7 +1081,7 @@ Workflow repository URL (git, github, etc.) or null if local
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Repository](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-repository.md))
 
 * can be null
 
@@ -1089,7 +1089,7 @@ Workflow repository URL (git, github, etc.) or null if local
 
 #### repository Type
 
-`string`
+`string` ([Repository](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-repository.md))
 
 #### repository Constraints
 
@@ -1113,15 +1113,15 @@ Git commit identifier (SHA) or null if not from a repository
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Commit ID](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-commit-id.md))
 
 * can be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-commitid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Workflow/properties/commitId")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-commit-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/Workflow/properties/commitId")
 
 #### commitId Type
 
-`string`
+`string` ([Commit ID](nextflow-lineage-v1beta1-schema-definitions-workflow-properties-commit-id.md))
 
 #### commitId Constraints
 
@@ -1155,11 +1155,11 @@ Reference this group by using
 {"$ref":"https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowOutput"}
 ```
 
-| Property                      | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                 |
-| :---------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [createdAt](#createdat-2)     | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowoutput-properties-createdat.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowOutput/properties/createdAt")               |
-| [workflowRun](#workflowrun-3) | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowoutput-properties-workflowrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowOutput/properties/workflowRun")           |
-| [output](#output-1)           | `array`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowoutput-properties-workflow-output-parameters.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowOutput/properties/output") |
+| Property                      | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                  |
+| :---------------------------- | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [createdAt](#createdat-2)     | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowoutput-properties-created-at.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowOutput/properties/createdAt")               |
+| [workflowRun](#workflowrun-3) | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowoutput-properties-workflow-run-reference.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowOutput/properties/workflowRun") |
+| [output](#output-1)           | `array`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowoutput-properties-workflow-output-parameters.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowOutput/properties/output")  |
 
 ### createdAt
 
@@ -1169,15 +1169,15 @@ Creation date of the workflow output (ISO 8601 format)
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Created At](nextflow-lineage-v1beta1-schema-definitions-workflowoutput-properties-created-at.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowoutput-properties-createdat.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowOutput/properties/createdAt")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowoutput-properties-created-at.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowOutput/properties/createdAt")
 
 #### createdAt Type
 
-`string`
+`string` ([Created At](nextflow-lineage-v1beta1-schema-definitions-workflowoutput-properties-created-at.md))
 
 #### createdAt Constraints
 
@@ -1191,15 +1191,15 @@ Workflow run that generated the output
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Workflow Run Reference](nextflow-lineage-v1beta1-schema-definitions-workflowoutput-properties-workflow-run-reference.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowoutput-properties-workflowrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowOutput/properties/workflowRun")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowoutput-properties-workflow-run-reference.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowOutput/properties/workflowRun")
 
 #### workflowRun Type
 
-`string`
+`string` ([Workflow Run Reference](nextflow-lineage-v1beta1-schema-definitions-workflowoutput-properties-workflow-run-reference.md))
 
 ### output
 
@@ -1230,8 +1230,8 @@ Reference this group by using
 | Property                  | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                    |
 | :------------------------ | :------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [workflow](#workflow)     | `object` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflow.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/workflow")                                 |
-| [sessionId](#sessionid-1) | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-sessionid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/sessionId")        |
-| [name](#name-2)           | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/name")                  |
+| [sessionId](#sessionid-1) | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-session-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/sessionId")       |
+| [name](#name-2)           | `string` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-workflow-run-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/name")     |
 | [params](#params)         | `array`  | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-workflow-parameters.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/params") |
 | [config](#config)         | `object` | Required | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-configuration.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/config")       |
 | [metadata](#metadata)     | `object` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/metadata")                      |
@@ -1262,15 +1262,15 @@ Execution session identifier - UUID format
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Session ID](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-session-id.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-sessionid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/sessionId")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-session-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/sessionId")
 
 #### sessionId Type
 
-`string`
+`string` ([Session ID](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-session-id.md))
 
 #### sessionId Constraints
 
@@ -1296,15 +1296,15 @@ Workflow run name - often auto-generated or user-provided
 
 * is required
 
-* Type: `string`
+* Type: `string` ([Workflow Run Name](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-workflow-run-name.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/name")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-workflow-run-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRun/properties/name")
 
 #### name Type
 
-`string`
+`string` ([Workflow Run Name](nextflow-lineage-v1beta1-schema-definitions-workflowrun-properties-workflow-run-name.md))
 
 #### name Constraints
 
@@ -1388,35 +1388,35 @@ Reference this group by using
 
 | Property                            | Type      | Required | Nullable       | Defined by                                                                                                                                                                                                                                                            |
 | :---------------------------------- | :-------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [runName](#runname)                 | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-runname.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/runName")                    |
-| [scriptId](#scriptid)               | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-scriptid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/scriptId")                  |
-| [scriptFile](#scriptfile)           | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-scriptfile.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/scriptFile")              |
-| [scriptName](#scriptname)           | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-scriptname.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/scriptName")              |
+| [runName](#runname)                 | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-run-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/runName")                   |
+| [scriptId](#scriptid)               | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-script-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/scriptId")                 |
+| [scriptFile](#scriptfile)           | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-script-file.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/scriptFile")             |
+| [scriptName](#scriptname)           | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-script-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/scriptName")             |
 | [repository](#repository-1)         | `string`  | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-repository.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/repository")              |
-| [commitId](#commitid-1)             | `string`  | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-commitid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/commitId")                  |
+| [commitId](#commitid-1)             | `string`  | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-commit-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/commitId")                 |
 | [revision](#revision)               | `string`  | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-revision.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/revision")                  |
-| [start](#start)                     | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-start.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/start")                        |
-| [commandLine](#commandline)         | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-commandline.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/commandLine")            |
+| [start](#start)                     | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-start-time.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/start")                   |
+| [commandLine](#commandline)         | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-command-line.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/commandLine")           |
 | [nextflow](#nextflow)               | `object`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-nextflow-runtime-metadata.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/nextflow") |
-| [projectDir](#projectdir)           | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-projectdir.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/projectDir")              |
-| [projectName](#projectname)         | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-projectname.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/projectName")            |
-| [launchDir](#launchdir)             | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-launchdir.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/launchDir")                |
-| [outputDir](#outputdir)             | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-outputdir.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/outputDir")                |
-| [workDir](#workdir)                 | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-workdir.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/workDir")                    |
-| [homeDir](#homedir)                 | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-homedir.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/homeDir")                    |
-| [userName](#username)               | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-username.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/userName")                  |
+| [projectDir](#projectdir)           | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-project-directory.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/projectDir")       |
+| [projectName](#projectname)         | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-project-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/projectName")           |
+| [launchDir](#launchdir)             | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-launch-directory.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/launchDir")         |
+| [outputDir](#outputdir)             | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-output-directory.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/outputDir")         |
+| [workDir](#workdir)                 | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-work-directory.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/workDir")             |
+| [homeDir](#homedir)                 | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-home-directory.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/homeDir")             |
+| [userName](#username)               | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-user-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/userName")                 |
 | [profile](#profile)                 | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-profile.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/profile")                    |
-| [sessionId](#sessionid-2)           | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-sessionid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/sessionId")                |
+| [sessionId](#sessionid-2)           | `string`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-session-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/sessionId")               |
 | [resume](#resume)                   | `boolean` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-resume.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/resume")                      |
-| [stubRun](#stubrun)                 | `boolean` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-stubrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/stubRun")                    |
+| [stubRun](#stubrun)                 | `boolean` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-stub-run.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/stubRun")                   |
 | [preview](#preview)                 | `boolean` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-preview.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/preview")                    |
-| [containerEngine](#containerengine) | `string`  | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-containerengine.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/containerEngine")    |
+| [containerEngine](#containerengine) | `string`  | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-container-engine.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/containerEngine")   |
 | [container](#container-1)           | Multiple  | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-container.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/container")                |
 | [configFiles](#configfiles)         | `array`   | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-configuration-files.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/configFiles")    |
 | [manifest](#manifest)               | `object`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-manifest.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/manifest")                  |
 | [wave](#wave)                       | `object`  | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-wave-metadata.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/wave")                 |
 | [fusion](#fusion)                   | `object`  | Optional | can be null    | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-fusion-metadata.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/fusion")             |
-| [failOnIgnore](#failonignore)       | `boolean` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-failonignore.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/failOnIgnore")          |
+| [failOnIgnore](#failonignore)       | `boolean` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-fail-on-ignore.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/failOnIgnore")        |
 | [platform](#platform)               | `object`  | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/platform")                                         |
 | Additional Properties               | Any       | Optional | can be null    |                                                                                                                                                                                                                                                                       |
 
@@ -1428,15 +1428,15 @@ Mnemonic name of the workflow run
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Run Name](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-run-name.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-runname.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/runName")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-run-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/runName")
 
 #### runName Type
 
-`string`
+`string` ([Run Name](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-run-name.md))
 
 #### runName Examples
 
@@ -1456,15 +1456,15 @@ Checksum of the main workflow script
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Script ID](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-script-id.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-scriptid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/scriptId")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-script-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/scriptId")
 
 #### scriptId Type
 
-`string`
+`string` ([Script ID](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-script-id.md))
 
 ### scriptFile
 
@@ -1474,15 +1474,15 @@ Path/URI of the main workflow script
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Script File](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-script-file.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-scriptfile.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/scriptFile")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-script-file.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/scriptFile")
 
 #### scriptFile Type
 
-`string`
+`string` ([Script File](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-script-file.md))
 
 ### scriptName
 
@@ -1492,15 +1492,15 @@ File name of the main workflow script
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Script Name](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-script-name.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-scriptname.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/scriptName")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-script-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/scriptName")
 
 #### scriptName Type
 
-`string`
+`string` ([Script Name](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-script-name.md))
 
 ### repository
 
@@ -1510,7 +1510,7 @@ Workflow project repository URL, or null if run locally
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Repository](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-repository.md))
 
 * can be null
 
@@ -1518,7 +1518,7 @@ Workflow project repository URL, or null if run locally
 
 #### repository Type
 
-`string`
+`string` ([Repository](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-repository.md))
 
 ### commitId
 
@@ -1528,15 +1528,15 @@ Git commit identifier of the workflow project, or null
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Commit ID](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-commit-id.md))
 
 * can be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-commitid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/commitId")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-commit-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/commitId")
 
 #### commitId Type
 
-`string`
+`string` ([Commit ID](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-commit-id.md))
 
 ### revision
 
@@ -1546,7 +1546,7 @@ Git branch or tag of the workflow project, or null
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Revision](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-revision.md))
 
 * can be null
 
@@ -1554,7 +1554,7 @@ Git branch or tag of the workflow project, or null
 
 #### revision Type
 
-`string`
+`string` ([Revision](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-revision.md))
 
 ### start
 
@@ -1564,15 +1564,15 @@ Timestamp when the workflow run started (ISO 8601 format)
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Start Time](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-start-time.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-start.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/start")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-start-time.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/start")
 
 #### start Type
 
-`string`
+`string` ([Start Time](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-start-time.md))
 
 #### start Constraints
 
@@ -1586,15 +1586,15 @@ Command line used to launch the workflow run
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Command Line](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-command-line.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-commandline.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/commandLine")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-command-line.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/commandLine")
 
 #### commandLine Type
 
-`string`
+`string` ([Command Line](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-command-line.md))
 
 #### commandLine Examples
 
@@ -1641,15 +1641,15 @@ Directory where the workflow project is stored
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Project Directory](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-project-directory.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-projectdir.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/projectDir")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-project-directory.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/projectDir")
 
 #### projectDir Type
 
-`string`
+`string` ([Project Directory](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-project-directory.md))
 
 ### projectName
 
@@ -1659,15 +1659,15 @@ Name of the workflow project
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Project Name](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-project-name.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-projectname.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/projectName")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-project-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/projectName")
 
 #### projectName Type
 
-`string`
+`string` ([Project Name](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-project-name.md))
 
 ### launchDir
 
@@ -1677,15 +1677,15 @@ Directory where the workflow run was launched
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Launch Directory](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-launch-directory.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-launchdir.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/launchDir")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-launch-directory.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/launchDir")
 
 #### launchDir Type
 
-`string`
+`string` ([Launch Directory](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-launch-directory.md))
 
 ### outputDir
 
@@ -1695,15 +1695,15 @@ Workflow output directory
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Output Directory](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-output-directory.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-outputdir.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/outputDir")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-output-directory.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/outputDir")
 
 #### outputDir Type
 
-`string`
+`string` ([Output Directory](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-output-directory.md))
 
 ### workDir
 
@@ -1713,15 +1713,15 @@ Directory where tasks temporary files are stored
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Work Directory](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-work-directory.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-workdir.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/workDir")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-work-directory.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/workDir")
 
 #### workDir Type
 
-`string`
+`string` ([Work Directory](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-work-directory.md))
 
 ### homeDir
 
@@ -1731,15 +1731,15 @@ User home directory
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Home Directory](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-home-directory.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-homedir.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/homeDir")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-home-directory.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/homeDir")
 
 #### homeDir Type
 
-`string`
+`string` ([Home Directory](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-home-directory.md))
 
 ### userName
 
@@ -1749,15 +1749,15 @@ Name of the user that launched the workflow run
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([User Name](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-user-name.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-username.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/userName")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-user-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/userName")
 
 #### userName Type
 
-`string`
+`string` ([User Name](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-user-name.md))
 
 ### profile
 
@@ -1767,7 +1767,7 @@ Used configuration profile(s)
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Profile](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-profile.md))
 
 * cannot be null
 
@@ -1775,7 +1775,7 @@ Used configuration profile(s)
 
 #### profile Type
 
-`string`
+`string` ([Profile](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-profile.md))
 
 ### sessionId
 
@@ -1785,15 +1785,15 @@ Unique identifier (UUID) associated with the execution session
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Session ID](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-session-id.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-sessionid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/sessionId")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-session-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/sessionId")
 
 #### sessionId Type
 
-`string`
+`string` ([Session ID](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-session-id.md))
 
 ### resume
 
@@ -1803,7 +1803,7 @@ Whether the run was launched with the resume option
 
 * is optional
 
-* Type: `boolean`
+* Type: `boolean` ([Resume](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-resume.md))
 
 * cannot be null
 
@@ -1811,7 +1811,7 @@ Whether the run was launched with the resume option
 
 #### resume Type
 
-`boolean`
+`boolean` ([Resume](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-resume.md))
 
 ### stubRun
 
@@ -1821,15 +1821,15 @@ Whether the run was launched in stub-run mode
 
 * is optional
 
-* Type: `boolean`
+* Type: `boolean` ([Stub Run](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-stub-run.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-stubrun.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/stubRun")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-stub-run.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/stubRun")
 
 #### stubRun Type
 
-`boolean`
+`boolean` ([Stub Run](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-stub-run.md))
 
 ### preview
 
@@ -1839,7 +1839,7 @@ Whether the run was launched in preview mode
 
 * is optional
 
-* Type: `boolean`
+* Type: `boolean` ([Preview](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-preview.md))
 
 * cannot be null
 
@@ -1847,7 +1847,7 @@ Whether the run was launched in preview mode
 
 #### preview Type
 
-`boolean`
+`boolean` ([Preview](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-preview.md))
 
 ### containerEngine
 
@@ -1857,15 +1857,15 @@ Container engine used to execute tasks, or null
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Container Engine](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-container-engine.md))
 
 * can be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-containerengine.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/containerEngine")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-container-engine.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/containerEngine")
 
 #### containerEngine Type
 
-`string`
+`string` ([Container Engine](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-container-engine.md))
 
 ### container
 
@@ -1875,7 +1875,7 @@ Default container image, or a map of process name to container image
 
 * is optional
 
-* Type: any of the following: `string` or `object` ([Details](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-container.md))
+* Type: any of the following: `string` or `object` ([Container](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-container.md))
 
 * can be null
 
@@ -1883,7 +1883,7 @@ Default container image, or a map of process name to container image
 
 #### container Type
 
-any of the following: `string` or `object` ([Details](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-container.md))
+any of the following: `string` or `object` ([Container](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-container.md))
 
 ### configFiles
 
@@ -1893,7 +1893,7 @@ Configuration files used for the run
 
 * is optional
 
-* Type: `string[]`
+* Type: `string[]` ([Configuration File](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-configuration-files-configuration-file.md))
 
 * cannot be null
 
@@ -1901,7 +1901,7 @@ Configuration files used for the run
 
 #### configFiles Type
 
-`string[]`
+`string[]` ([Configuration File](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-configuration-files-configuration-file.md))
 
 ### manifest
 
@@ -1965,15 +1965,15 @@ Whether the run fails on ignored errors
 
 * is optional
 
-* Type: `boolean`
+* Type: `boolean` ([Fail On Ignore](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-fail-on-ignore.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-failonignore.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/failOnIgnore")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-fail-on-ignore.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/failOnIgnore")
 
 #### failOnIgnore Type
 
-`boolean`
+`boolean` ([Fail On Ignore](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-fail-on-ignore.md))
 
 ### platform
 
@@ -2007,8 +2007,8 @@ Reference this group by using
 
 | Property                    | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                           |
 | :-------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [workflowId](#workflowid)   | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflowid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workflowId")                   |
-| [workflowUrl](#workflowurl) | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflowurl.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workflowUrl")                 |
+| [workflowId](#workflowid)   | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflow-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workflowId")                  |
+| [workflowUrl](#workflowurl) | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflow-url.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workflowUrl")                |
 | [user](#user)               | `object` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/user")                      |
 | [workspace](#workspace)     | `object` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-workspace.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workspace")            |
 | [computeEnv](#computeenv)   | `object` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/computeEnv") |
@@ -2024,15 +2024,15 @@ Seqera Platform workflow identifier
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Workflow ID](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflow-id.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflowid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workflowId")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflow-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workflowId")
 
 #### workflowId Type
 
-`string`
+`string` ([Workflow ID](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflow-id.md))
 
 #### workflowId Examples
 
@@ -2048,15 +2048,15 @@ Seqera Platform watch URL for the workflow execution
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Workflow URL](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflow-url.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflowurl.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workflowUrl")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflow-url.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workflowUrl")
 
 #### workflowUrl Type
 
-`string`
+`string` ([Workflow URL](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflow-url.md))
 
 ### user
 
@@ -2138,7 +2138,7 @@ Platform labels attached to the workflow execution
 
 * is optional
 
-* Type: `string[]`
+* Type: `string[]` ([Platform Label](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-labels-platform-label.md))
 
 * cannot be null
 
@@ -2146,7 +2146,7 @@ Platform labels attached to the workflow execution
 
 #### labels Type
 
-`string[]`
+`string[]` ([Platform Label](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-labels-platform-label.md))
 
 ### Additional Properties
 

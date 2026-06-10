@@ -11,6 +11,7 @@
             "properties": {
                 "value": {
                     "type": "string",
+                    "title": "Checksum Value",
                     "pattern": "^[a-fA-F0-9]+$",
                     "minLength": 1,
                     "description": "The checksum value as a hexadecimal string",
@@ -21,6 +22,7 @@
                 },
                 "algorithm": {
                     "type": "string",
+                    "title": "Checksum Algorithm",
                     "enum": [
                         "nextflow"
                     ],
@@ -28,6 +30,7 @@
                 },
                 "mode": {
                     "type": "string",
+                    "title": "Checksum Mode",
                     "enum": [
                         "standard",
                         "deep",
@@ -57,6 +60,7 @@
             "properties": {
                 "path": {
                     "type": "string",
+                    "title": "Data Path",
                     "format": "uri",
                     "description": "Real path of the data as a URI (file://, s3://, etc.)",
                     "examples": [
@@ -66,6 +70,7 @@
                 },
                 "checksum": {
                     "$ref": "#/definitions/Checksum",
+                    "title": "Data Checksum",
                     "description": "Checksum of the data content"
                 }
             },
@@ -82,6 +87,7 @@
             "properties": {
                 "type": {
                     "type": "string",
+                    "title": "Parameter Type",
                     "enum": [
                         "stdout",
                         "stdin",
@@ -106,6 +112,7 @@
                 },
                 "name": {
                     "type": "string",
+                    "title": "Parameter Name",
                     "pattern": "^[a-zA-Z_][a-zA-Z0-9_]*$",
                     "minLength": 1,
                     "description": "The parameter name - must be a valid identifier",
@@ -145,6 +152,7 @@
             "properties": {
                 "path": {
                     "type": "string",
+                    "title": "Output Path",
                     "format": "uri",
                     "description": "Real path of the output data as a URI (file://, s3://, etc.)",
                     "examples": [
@@ -154,10 +162,12 @@
                 },
                 "checksum": {
                     "$ref": "#/definitions/Checksum",
+                    "title": "Output Checksum",
                     "description": "Checksum of the output data"
                 },
                 "source": {
                     "type": "string",
+                    "title": "Output Source",
                     "pattern": "^lid://[a-fA-F0-9]+(/.*)?$",
                     "description": "Entity that generated the data - lid:// URI referencing FileOutput, TaskRun, or WorkflowRun",
                     "examples": [
@@ -167,6 +177,7 @@
                 },
                 "workflowRun": {
                     "type": "string",
+                    "title": "Workflow Run Reference",
                     "pattern": "^lid://[a-fA-F0-9]+$",
                     "description": "Reference to the WorkflowRun that generated the data - lid:// URI",
                     "examples": [
@@ -178,6 +189,7 @@
                         "string",
                         "null"
                     ],
+                    "title": "Task Run Reference",
                     "pattern": "^lid://[a-fA-F0-9]+$",
                     "description": "Reference to the task that generated the data - lid:// URI (null for workflow-level outputs)",
                     "examples": [
@@ -187,16 +199,19 @@
                 },
                 "size": {
                     "type": "integer",
+                    "title": "Output Size",
                     "minimum": 0,
                     "description": "Size of the data"
                 },
                 "createdAt": {
                     "type": "string",
+                    "title": "Created At",
                     "format": "date-time",
                     "description": "Data creation date (ISO 8601 format)"
                 },
                 "modifiedAt": {
                     "type": "string",
+                    "title": "Modified At",
                     "format": "date-time",
                     "description": "Data last modified date (ISO 8601 format)"
                 },
@@ -228,14 +243,17 @@
             "properties": {
                 "taskRun": {
                     "type": "string",
+                    "title": "Task Run Reference",
                     "description": "Reference to the task that generated the output"
                 },
                 "workflowRun": {
                     "type": "string",
+                    "title": "Workflow Run Reference",
                     "description": "Reference to the WorkflowRun that generated the output"
                 },
                 "createdAt": {
                     "type": "string",
+                    "title": "Created At",
                     "format": "date-time",
                     "description": "Creation date of this task output description (ISO 8601 format)"
                 },
@@ -272,6 +290,7 @@
             "properties": {
                 "sessionId": {
                     "type": "string",
+                    "title": "Session ID",
                     "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
                     "description": "Execution session identifier - UUID format",
                     "examples": [
@@ -280,6 +299,7 @@
                 },
                 "name": {
                     "type": "string",
+                    "title": "Task Name",
                     "minLength": 1,
                     "description": "Task name as defined in the workflow",
                     "examples": [
@@ -290,10 +310,12 @@
                 },
                 "codeChecksum": {
                     "$ref": "#/definitions/Checksum",
+                    "title": "Code Checksum",
                     "description": "Checksum of the task source code"
                 },
                 "script": {
                     "type": "string",
+                    "title": "Task Script",
                     "description": "Resolved task script"
                 },
                 "input": {
@@ -309,6 +331,7 @@
                         "string",
                         "null"
                     ],
+                    "title": "Container",
                     "description": "Container used for the task run"
                 },
                 "conda": {
@@ -316,6 +339,7 @@
                         "string",
                         "null"
                     ],
+                    "title": "Conda Environment",
                     "description": "Conda environment used for the task run"
                 },
                 "spack": {
@@ -323,6 +347,7 @@
                         "string",
                         "null"
                     ],
+                    "title": "Spack Environment",
                     "description": "Spack environment used for the task run"
                 },
                 "architecture": {
@@ -330,6 +355,7 @@
                         "string",
                         "null"
                     ],
+                    "title": "Architecture",
                     "description": "Architecture defined in the Spack environment used for the task run"
                 },
                 "globalVars": {
@@ -347,6 +373,7 @@
                 },
                 "workflowRun": {
                     "type": "string",
+                    "title": "Workflow Run Reference",
                     "description": "Workflow run associated to the task run"
                 }
             },
@@ -391,6 +418,7 @@
                         "string",
                         "null"
                     ],
+                    "title": "Repository",
                     "format": "uri",
                     "description": "Workflow repository URL (git, github, etc.) or null if local",
                     "examples": [
@@ -403,6 +431,7 @@
                         "string",
                         "null"
                     ],
+                    "title": "Commit ID",
                     "pattern": "^[a-fA-F0-9]{6,40}$",
                     "description": "Git commit identifier (SHA) or null if not from a repository",
                     "examples": [
@@ -424,11 +453,13 @@
             "properties": {
                 "createdAt": {
                     "type": "string",
+                    "title": "Created At",
                     "format": "date-time",
                     "description": "Creation date of the workflow output (ISO 8601 format)"
                 },
                 "workflowRun": {
                     "type": "string",
+                    "title": "Workflow Run Reference",
                     "description": "Workflow run that generated the output"
                 },
                 "output": {
@@ -454,10 +485,12 @@
             "properties": {
                 "workflow": {
                     "$ref": "#/definitions/Workflow",
+                    "title": "Workflow Definition",
                     "description": "Workflow definition including script files and repository information"
                 },
                 "sessionId": {
                     "type": "string",
+                    "title": "Session ID",
                     "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
                     "description": "Execution session identifier - UUID format",
                     "examples": [
@@ -466,6 +499,7 @@
                 },
                 "name": {
                     "type": "string",
+                    "title": "Workflow Run Name",
                     "minLength": 1,
                     "description": "Workflow run name - often auto-generated or user-provided",
                     "examples": [
@@ -489,6 +523,7 @@
                 },
                 "metadata": {
                     "$ref": "#/definitions/WorkflowRunMetadata",
+                    "title": "Workflow Run Metadata",
                     "description": "Raw workflow execution metadata (introduced in Nextflow 26.04). Captures the resolved workflow metadata available at the start of the run, including Seqera Platform context when applicable. May be null/absent for runs recorded by older Nextflow versions or when metadata collection fails."
                 }
             },
@@ -508,6 +543,7 @@
             "properties": {
                 "runName": {
                     "type": "string",
+                    "title": "Run Name",
                     "description": "Mnemonic name of the workflow run",
                     "examples": [
                         "big_kare",
@@ -516,35 +552,43 @@
                 },
                 "scriptId": {
                     "type": "string",
+                    "title": "Script ID",
                     "description": "Checksum of the main workflow script"
                 },
                 "scriptFile": {
                     "type": "string",
+                    "title": "Script File",
                     "description": "Path/URI of the main workflow script"
                 },
                 "scriptName": {
                     "type": "string",
+                    "title": "Script Name",
                     "description": "File name of the main workflow script"
                 },
                 "repository": {
                     "type": ["string", "null"],
+                    "title": "Repository",
                     "description": "Workflow project repository URL, or null if run locally"
                 },
                 "commitId": {
                     "type": ["string", "null"],
+                    "title": "Commit ID",
                     "description": "Git commit identifier of the workflow project, or null"
                 },
                 "revision": {
                     "type": ["string", "null"],
+                    "title": "Revision",
                     "description": "Git branch or tag of the workflow project, or null"
                 },
                 "start": {
                     "type": "string",
+                    "title": "Start Time",
                     "format": "date-time",
                     "description": "Timestamp when the workflow run started (ISO 8601 format)"
                 },
                 "commandLine": {
                     "type": "string",
+                    "title": "Command Line",
                     "description": "Command line used to launch the workflow run",
                     "examples": [
                         "nextflow run 'https://github.com/nextflow-io/hello' -name big_kare -with-tower -r master"
@@ -567,65 +611,80 @@
                 },
                 "projectDir": {
                     "type": "string",
+                    "title": "Project Directory",
                     "description": "Directory where the workflow project is stored"
                 },
                 "projectName": {
                     "type": "string",
+                    "title": "Project Name",
                     "description": "Name of the workflow project"
                 },
                 "launchDir": {
                     "type": "string",
+                    "title": "Launch Directory",
                     "description": "Directory where the workflow run was launched"
                 },
                 "outputDir": {
                     "type": "string",
+                    "title": "Output Directory",
                     "description": "Workflow output directory"
                 },
                 "workDir": {
                     "type": "string",
+                    "title": "Work Directory",
                     "description": "Directory where tasks temporary files are stored"
                 },
                 "homeDir": {
                     "type": "string",
+                    "title": "Home Directory",
                     "description": "User home directory"
                 },
                 "userName": {
                     "type": "string",
+                    "title": "User Name",
                     "description": "Name of the user that launched the workflow run"
                 },
                 "profile": {
                     "type": "string",
+                    "title": "Profile",
                     "description": "Used configuration profile(s)"
                 },
                 "sessionId": {
                     "type": "string",
+                    "title": "Session ID",
                     "description": "Unique identifier (UUID) associated with the execution session"
                 },
                 "resume": {
                     "type": "boolean",
+                    "title": "Resume",
                     "description": "Whether the run was launched with the resume option"
                 },
                 "stubRun": {
                     "type": "boolean",
+                    "title": "Stub Run",
                     "description": "Whether the run was launched in stub-run mode"
                 },
                 "preview": {
                     "type": "boolean",
+                    "title": "Preview",
                     "description": "Whether the run was launched in preview mode"
                 },
                 "containerEngine": {
                     "type": ["string", "null"],
+                    "title": "Container Engine",
                     "description": "Container engine used to execute tasks, or null"
                 },
                 "container": {
-                    "description": "Default container image, or a map of process name to container image",
-                    "type": ["string", "object", "null"]
+                    "type": ["string", "object", "null"],
+                    "title": "Container",
+                    "description": "Default container image, or a map of process name to container image"
                 },
                 "configFiles": {
                     "type": "array",
                     "title": "Configuration Files",
                     "items": {
-                        "type": "string"
+                        "type": "string",
+                        "title": "Configuration File"
                     },
                     "description": "Configuration files used for the run"
                 },
@@ -646,10 +705,12 @@
                 },
                 "failOnIgnore": {
                     "type": "boolean",
+                    "title": "Fail On Ignore",
                     "description": "Whether the run fails on ignored errors"
                 },
                 "platform": {
                     "$ref": "#/definitions/PlatformMetadata",
+                    "title": "Platform Metadata",
                     "description": "Seqera Platform metadata for the workflow execution, when run via the Platform"
                 }
             },
@@ -662,6 +723,7 @@
             "properties": {
                 "workflowId": {
                     "type": "string",
+                    "title": "Workflow ID",
                     "description": "Seqera Platform workflow identifier",
                     "examples": [
                         "wf1234"
@@ -669,6 +731,7 @@
                 },
                 "workflowUrl": {
                     "type": "string",
+                    "title": "Workflow URL",
                     "description": "Seqera Platform watch URL for the workflow execution"
                 },
                 "user": {
@@ -678,14 +741,17 @@
                     "properties": {
                         "id": {
                             "type": "string",
+                            "title": "User ID",
                             "description": "User identifier"
                         },
                         "userName": {
                             "type": "string",
+                            "title": "User Name",
                             "description": "User name"
                         },
                         "organization": {
                             "type": "string",
+                            "title": "User Organization",
                             "description": "User organization"
                         }
                     }
@@ -697,18 +763,22 @@
                     "properties": {
                         "id": {
                             "type": "string",
+                            "title": "Workspace ID",
                             "description": "Workspace identifier"
                         },
                         "name": {
                             "type": "string",
+                            "title": "Workspace Name",
                             "description": "Workspace name"
                         },
                         "fullName": {
                             "type": "string",
+                            "title": "Workspace Full Name",
                             "description": "Workspace full name"
                         },
                         "organization": {
                             "type": "string",
+                            "title": "Workspace Organization",
                             "description": "Organization name"
                         }
                     }
@@ -720,14 +790,17 @@
                     "properties": {
                         "id": {
                             "type": "string",
+                            "title": "Compute Environment ID",
                             "description": "Compute environment identifier"
                         },
                         "name": {
                             "type": "string",
+                            "title": "Compute Environment Name",
                             "description": "Compute environment name"
                         },
                         "platform": {
                             "type": "string",
+                            "title": "Compute Environment Platform",
                             "description": "Compute environment platform (e.g. aws-batch, azure-batch)"
                         }
                     }
@@ -739,18 +812,22 @@
                     "properties": {
                         "id": {
                             "type": "string",
+                            "title": "Pipeline ID",
                             "description": "Pipeline identifier"
                         },
                         "name": {
                             "type": "string",
+                            "title": "Pipeline Name",
                             "description": "Pipeline name"
                         },
                         "revision": {
                             "type": "string",
+                            "title": "Pipeline Revision",
                             "description": "Pipeline revision"
                         },
                         "commitId": {
                             "type": "string",
+                            "title": "Pipeline Commit ID",
                             "description": "Pipeline commit identifier"
                         }
                     }
@@ -759,7 +836,8 @@
                     "type": "array",
                     "title": "Platform Labels",
                     "items": {
-                        "type": "string"
+                        "type": "string",
+                        "title": "Platform Label"
                     },
                     "description": "Platform labels attached to the workflow execution"
                 }
@@ -775,6 +853,7 @@
             "properties": {
                 "version": {
                     "type": "string",
+                    "title": "Lineage Version",
                     "const": "lineage/v1beta1",
                     "description": "Lineage model version identifier - must be 'lineage/v1beta1'",
                     "examples": [
@@ -783,6 +862,7 @@
                 },
                 "kind": {
                     "type": "string",
+                    "title": "Object Kind",
                     "enum": [
                         "WorkflowRun",
                         "WorkflowOutput",
@@ -794,6 +874,7 @@
                     "description": "Type discriminator for polymorphic lineage objects"
                 },
                 "spec": {
+                    "title": "Lineage Object Spec",
                     "description": "The actual lineage object data wrapped in the spec field",
                     "oneOf": [
                         {
@@ -831,6 +912,7 @@
             "properties": {
                 "version": {
                     "type": "string",
+                    "title": "Lineage Version",
                     "const": "lineage/v1beta1",
                     "description": "Lineage model version identifier - must be 'lineage/v1beta1'",
                     "examples": [

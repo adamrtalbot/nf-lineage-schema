@@ -16,12 +16,12 @@ Platform pipeline for the workflow execution
 
 # pipeline Properties
 
-| Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                      |
-| :-------------------- | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [id](#id)             | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/pipeline/properties/id")             |
-| [name](#name)         | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/pipeline/properties/name")         |
-| [revision](#revision) | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-revision.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/pipeline/properties/revision") |
-| [commitId](#commitid) | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-commitid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/pipeline/properties/commitId") |
+| Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                                |
+| :-------------------- | :------- | :------- | :------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [id](#id)             | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-pipeline-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/pipeline/properties/id")              |
+| [name](#name)         | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-pipeline-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/pipeline/properties/name")          |
+| [revision](#revision) | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-pipeline-revision.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/pipeline/properties/revision")  |
+| [commitId](#commitid) | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-pipeline-commit-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/pipeline/properties/commitId") |
 
 ## id
 
@@ -31,15 +31,15 @@ Pipeline identifier
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Pipeline ID](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-pipeline-id.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/pipeline/properties/id")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-pipeline-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/pipeline/properties/id")
 
 ### id Type
 
-`string`
+`string` ([Pipeline ID](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-pipeline-id.md))
 
 ## name
 
@@ -49,15 +49,15 @@ Pipeline name
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Pipeline Name](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-pipeline-name.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/pipeline/properties/name")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-pipeline-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/pipeline/properties/name")
 
 ### name Type
 
-`string`
+`string` ([Pipeline Name](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-pipeline-name.md))
 
 ## revision
 
@@ -67,15 +67,15 @@ Pipeline revision
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Pipeline Revision](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-pipeline-revision.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-revision.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/pipeline/properties/revision")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-pipeline-revision.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/pipeline/properties/revision")
 
 ### revision Type
 
-`string`
+`string` ([Pipeline Revision](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-pipeline-revision.md))
 
 ## commitId
 
@@ -85,12 +85,12 @@ Pipeline commit identifier
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Pipeline Commit ID](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-pipeline-commit-id.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-commitid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/pipeline/properties/commitId")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-pipeline-commit-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/pipeline/properties/commitId")
 
 ### commitId Type
 
-`string`
+`string` ([Pipeline Commit ID](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-pipeline-properties-pipeline-commit-id.md))

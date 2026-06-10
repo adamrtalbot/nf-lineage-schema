@@ -18,8 +18,8 @@ Seqera Platform metadata associated with a workflow execution (introduced in Nex
 
 | Property                    | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                           |
 | :-------------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [workflowId](#workflowid)   | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflowid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workflowId")                   |
-| [workflowUrl](#workflowurl) | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflowurl.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workflowUrl")                 |
+| [workflowId](#workflowid)   | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflow-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workflowId")                  |
+| [workflowUrl](#workflowurl) | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflow-url.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workflowUrl")                |
 | [user](#user)               | `object` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/user")                      |
 | [workspace](#workspace)     | `object` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-workspace.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workspace")            |
 | [computeEnv](#computeenv)   | `object` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/computeEnv") |
@@ -35,15 +35,15 @@ Seqera Platform workflow identifier
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Workflow ID](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflow-id.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflowid.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workflowId")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflow-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workflowId")
 
 ### workflowId Type
 
-`string`
+`string` ([Workflow ID](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflow-id.md))
 
 ### workflowId Examples
 
@@ -59,15 +59,15 @@ Seqera Platform watch URL for the workflow execution
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Workflow URL](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflow-url.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflowurl.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workflowUrl")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflow-url.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/workflowUrl")
 
 ### workflowUrl Type
 
-`string`
+`string` ([Workflow URL](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-workflow-url.md))
 
 ## user
 
@@ -149,7 +149,7 @@ Platform labels attached to the workflow execution
 
 * is optional
 
-* Type: `string[]`
+* Type: `string[]` ([Platform Label](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-labels-platform-label.md))
 
 * cannot be null
 
@@ -157,7 +157,7 @@ Platform labels attached to the workflow execution
 
 ### labels Type
 
-`string[]`
+`string[]` ([Platform Label](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-labels-platform-label.md))
 
 ## Additional Properties
 

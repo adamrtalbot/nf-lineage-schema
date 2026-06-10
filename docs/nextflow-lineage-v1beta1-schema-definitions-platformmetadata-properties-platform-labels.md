@@ -12,4 +12,4 @@ Platform labels attached to the workflow execution
 
 ## labels Type
 
-`string[]`
+`string[]` ([Platform Label](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-labels-platform-label.md))

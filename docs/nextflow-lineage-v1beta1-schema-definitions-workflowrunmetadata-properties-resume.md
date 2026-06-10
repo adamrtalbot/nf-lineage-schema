@@ -1,4 +1,4 @@
-# Untitled boolean in Nextflow Lineage Data Model v1beta1 Schema
+# Resume Schema
 
 ```txt
 https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/resume
@@ -12,4 +12,4 @@ Whether the run was launched with the resume option
 
 ## resume Type
 
-`boolean`
+`boolean` ([Resume](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-resume.md))

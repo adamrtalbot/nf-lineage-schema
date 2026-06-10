@@ -1,4 +1,4 @@
-# Untitled string in Nextflow Lineage Data Model v1beta1 Schema
+# Profile Schema
 
 ```txt
 https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/profile
@@ -12,4 +12,4 @@ Used configuration profile(s)
 
 ## profile Type
 
-`string`
+`string` ([Profile](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-profile.md))

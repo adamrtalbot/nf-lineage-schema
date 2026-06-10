@@ -1,4 +1,4 @@
-# Untitled undefined type in Nextflow Lineage Data Model v1beta1 Schema
+# Revision Schema
 
 ```txt
 https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/revision
@@ -12,4 +12,4 @@ Git branch or tag of the workflow project, or null
 
 ## revision Type
 
-`string`
+`string` ([Revision](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-revision.md))

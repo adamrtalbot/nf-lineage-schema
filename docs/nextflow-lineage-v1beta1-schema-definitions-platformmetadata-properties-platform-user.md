@@ -16,11 +16,11 @@ Platform user executing the workflow
 
 # user Properties
 
-| Property                      | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                      |
-| :---------------------------- | :------- | :------- | :------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [id](#id)                     | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/user/properties/id")                     |
-| [userName](#username)         | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-username.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/user/properties/userName")         |
-| [organization](#organization) | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-organization.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/user/properties/organization") |
+| Property                      | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                           |
+| :---------------------------- | :------- | :------- | :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [id](#id)                     | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-user-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/user/properties/id")                     |
+| [userName](#username)         | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-user-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/user/properties/userName")             |
+| [organization](#organization) | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-user-organization.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/user/properties/organization") |
 
 ## id
 
@@ -30,15 +30,15 @@ User identifier
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([User ID](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-user-id.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/user/properties/id")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-user-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/user/properties/id")
 
 ### id Type
 
-`string`
+`string` ([User ID](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-user-id.md))
 
 ## userName
 
@@ -48,15 +48,15 @@ User name
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([User Name](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-user-name.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-username.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/user/properties/userName")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-user-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/user/properties/userName")
 
 ### userName Type
 
-`string`
+`string` ([User Name](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-user-name.md))
 
 ## organization
 
@@ -66,12 +66,12 @@ User organization
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([User Organization](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-user-organization.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-organization.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/user/properties/organization")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-user-organization.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/user/properties/organization")
 
 ### organization Type
 
-`string`
+`string` ([User Organization](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-user-properties-user-organization.md))

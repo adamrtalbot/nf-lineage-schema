@@ -1,4 +1,4 @@
-# Untitled undefined type in Nextflow Lineage Data Model v1beta1 Schema
+# Container Schema
 
 ```txt
 https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/WorkflowRunMetadata/properties/container
@@ -12,4 +12,4 @@ Default container image, or a map of process name to container image
 
 ## container Type
 
-any of the following: `string` or `object` ([Details](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-container.md))
+any of the following: `string` or `object` ([Container](nextflow-lineage-v1beta1-schema-definitions-workflowrunmetadata-properties-container.md))

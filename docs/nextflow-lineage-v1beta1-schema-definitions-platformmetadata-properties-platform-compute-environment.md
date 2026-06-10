@@ -16,11 +16,11 @@ Platform compute environment for the workflow execution
 
 # computeEnv Properties
 
-| Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                                   |
-| :-------------------- | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [id](#id)             | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/computeEnv/properties/id")             |
-| [name](#name)         | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/computeEnv/properties/name")         |
-| [platform](#platform) | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-platform.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/computeEnv/properties/platform") |
+| Property              | Type     | Required | Nullable       | Defined by                                                                                                                                                                                                                                                                                                                       |
+| :-------------------- | :------- | :------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [id](#id)             | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-compute-environment-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/computeEnv/properties/id")             |
+| [name](#name)         | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-compute-environment-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/computeEnv/properties/name")         |
+| [platform](#platform) | `string` | Optional | cannot be null | [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-compute-environment-platform.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/computeEnv/properties/platform") |
 
 ## id
 
@@ -30,15 +30,15 @@ Compute environment identifier
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Compute Environment ID](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-compute-environment-id.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/computeEnv/properties/id")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-compute-environment-id.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/computeEnv/properties/id")
 
 ### id Type
 
-`string`
+`string` ([Compute Environment ID](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-compute-environment-id.md))
 
 ## name
 
@@ -48,15 +48,15 @@ Compute environment name
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Compute Environment Name](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-compute-environment-name.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/computeEnv/properties/name")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-compute-environment-name.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/computeEnv/properties/name")
 
 ### name Type
 
-`string`
+`string` ([Compute Environment Name](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-compute-environment-name.md))
 
 ## platform
 
@@ -66,12 +66,12 @@ Compute environment platform (e.g. aws-batch, azure-batch)
 
 * is optional
 
-* Type: `string`
+* Type: `string` ([Compute Environment Platform](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-compute-environment-platform.md))
 
 * cannot be null
 
-* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-platform.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/computeEnv/properties/platform")
+* defined in: [Nextflow Lineage Data Model v1beta1](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-compute-environment-platform.md "https://nextflow.io/schemas/lineage/v1beta1/lineage-schema.json#/definitions/PlatformMetadata/properties/computeEnv/properties/platform")
 
 ### platform Type
 
-`string`
+`string` ([Compute Environment Platform](nextflow-lineage-v1beta1-schema-definitions-platformmetadata-properties-platform-compute-environment-properties-compute-environment-platform.md))
