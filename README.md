@@ -1,12 +1,10 @@
 # Nextflow Lineage Schema
 
-## ⚠️ Disclaimer
+## ⚠️ Warning
 
-This is an **unofficial schema** for the Nextflow lineage feature.
+This is **deprecated**
 
-- It is built manually by me
-- It is **not supported** in any way, shape, or form
-- Use at your own risk
+You should now use the official schema here: https://github.com/nextflow-io/schemas
 
 ## Compatibility
 
